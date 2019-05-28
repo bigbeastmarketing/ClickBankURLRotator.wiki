@@ -22,6 +22,8 @@ By default every hop goes to the developers account. Use the hop parameter to po
 
 1 in 10 hops go to the developer's ClickBank account to further development.
 
+Additionally the developer added the site to the 500,000 credit safelists on worldprofit.com. You can leave these the same, or signup on the sites, and enter your own safelist banners.
+
 ## 4) Help with development
 
 This project is released under the GPL 2.0 License. If you make changes please provide patches to help with development!
