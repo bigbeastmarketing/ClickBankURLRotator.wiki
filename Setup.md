@@ -1,4 +1,4 @@
-# Welcome to the ClickBank URL Rotator setup help!
+# ClickBank URL Rotator setup help.
 
 This PHP script downloads the ClickBank marketplace feed, and displays random items in an elegant view. This is useful to get lots and lots of ClickBank hops.
 
