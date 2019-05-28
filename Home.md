@@ -10,13 +10,13 @@ Download, pull or clone the repository to your server. No database required!
 
 Set up a cronjob, to execute fetch.php to automatically download the marketplace feed from ClickBank. Officially located here:
 
-`<a href="https://accounts.clickbank.com/feeds/marketplace_feed_v2.xml.zip">https://accounts.clickbank.com/feeds/marketplace_feed_v2.xml.zip</a>`
+`https://accounts.clickbank.com/feeds/marketplace_feed_v2.xml.zip`
 
 ## 3) Set up parameters
 
-By default every hop goes to the developers account use the hop parameter to point to your nickname like so;
+By default every hop goes to the developers account. Use the hop parameter to point to your nickname like so;
 
-`<a href="http://www.rotator.space/?hop=yournickname">http://www.rotator.space/?hop=yournickname</a>`
+`http://www.rotator.space/?hop=yournickname`
 
 1 in 10 hops go to the developer's ClickBank account to further development.
 
