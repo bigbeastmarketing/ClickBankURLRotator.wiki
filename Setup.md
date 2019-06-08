@@ -6,6 +6,8 @@ This PHP script downloads the ClickBank marketplace feed, and displays random it
 
 Download, pull or clone the repository to your server. No database required!
 
+Edit the config.php to suit your needs. $nickname is your ClickBank username. $ga is your google analytics tracking id.
+
 ## 2) Cronjob
 
 Set up a web cronjob to execute fetch.php to automatically download the marketplace feed from ClickBank. Officially located here:
