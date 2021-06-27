@@ -20,7 +20,7 @@ You can download the marketplace feed manually if you're server doesn't have wge
 
 By default every hop goes to the developers account. Use the hop parameter to point to your nickname like so:
 
-`http://www.affiliate-directory.biz/ClickBankURLRotator/index.php?hop=bigbeastmarketing`
+`http://www.affiliate-directory.biz/ClickBankURLRotator/index.php?hop=bigbeastmk`
 
 1 in 10 hops go to the developer's ClickBank account to further development.
 
